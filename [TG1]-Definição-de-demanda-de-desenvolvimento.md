@@ -21,7 +21,11 @@ Testes de qualidade -> Feedback -> Manutenção
 A equipe dispõe de conhecimento sobre o tema abordado, conhecimento artístico, programação em JavaScript e React.js, HTML e CSS e de manipulação de dados usando MySQL ou MongoDB. Para os serviços em nuvem usaremos Amazon AWS e para o versionamento do projeto GIT e GITHUB.
 
 ### 7. Identifique os principais critérios de qualidade para o produto
-Funcionalidades fluídas e optimizadas. Uma grande gama de palavras armazenadas a disposição. Identificar e corrigir o que for possível de bugs, glitches e exploits. Ter um design bonito e intuitivo para os jogadores. Compatibilidade com as plataformas que suportem páginas web. 
+* Funcionalidades fluídas e optimizadas. 
+* Uma grande gama de palavras armazenadas a disposição. 
+* Identificar e corrigir o que for possível de bugs, glitches e exploits. 
+* Ter um design bonito e intuitivo para os jogadores. 
+* Compatibilidade com as plataformas que suportem páginas web. 
 
 ### 8. Avalie os riscos (da não entrega, de falha e de desenvolvimento)
 A não entrega do produto ocorreria caso os requisitos de funcionamento e critérios de qualidade estabelecidos não fossem cumpridos. O risco de falha ou mal funcionamento do produto pode afetar negativamente o entretenimento e raciocínio lógico do jogador, podendo até mesmo reduzir o número de pessoas que acessariam o site para jogar. 
