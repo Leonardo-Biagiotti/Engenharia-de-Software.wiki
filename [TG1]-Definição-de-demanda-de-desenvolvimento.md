@@ -14,8 +14,7 @@ Um jogo interativo de web que consiste em descobrir que palavra será formada at
 Tanto clientes quanto usuários são indivíduos que buscam um jogo de raciocínio lógico baseado em um assunto cultural específico que lhes interessem. 
 
 ### 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
-Concepção da ideia -> Planejamento e modelagem do produto -> Implementação ->
-Testes de qualidade -> Feedback -> Manutenção 
+Primeiramente, identificamos a oportunidade percebida, reunimos ideias e as aproveitamos para iniciar o projeto. Em seguida, levantamos os requisitos para a realização e funcionamento do jogo, entre eles o estudo das linguagens de programação envolvidas, hospedagens na nuvem, plataformas e o público alvo a ser atingido. Em questão do projeto, iremos criar os diagramas necessários para definir e modelar a sua implementação, que logo será feita com base nos modelos definidos. Após a codificação, o projeto entrará em uma fase de testes e manutenções baseados no feedback com o propósito de garantir a bom funcionamento e a qualidade do software.
 
 ### 6. Descreva quais recursos a equipe dispõe para este desenvolvimento (técnicos/habilidades)
 A equipe dispõe de conhecimento sobre o tema abordado, conhecimento artístico, programação em JavaScript e React.js, HTML e CSS e de manipulação de dados usando MySQL ou MongoDB. Para os serviços em nuvem usaremos Amazon AWS e para o versionamento do projeto GIT e GITHUB.
