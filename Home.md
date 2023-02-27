@@ -19,7 +19,7 @@
     <tr>
         <td>Leonardo Biagiotti Beloti</td>
         <td>32160062</td>
-        <td>32160062@mackenzista.com.br</td>
+        <td>lb.beloti@gmail.com</td>
     </tr>
     <tr>
         <td>Lucas Damasceno da Cunha Lima</td>
