@@ -43,7 +43,6 @@
   <li> <a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG1%5D-Definição-de-demanda-de-desenvolvimento">[TG1] Definição de demanda de desenvolvimento</a>
   <ul>
     <li><a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG1%5D-Definição-de-demanda-de-desenvolvimento#quadro-de-modelo-de-negócios">Quadro de Modelo de Negócios</a></li>
-    <li><a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG1%5D-Definição-de-demanda-de-desenvolvimento#quadro-de-modelo-de-negócios"></a></li>
   </ul>
 </li>
 </ul>
