@@ -8,7 +8,7 @@ Uma área pouco explorada até então, vimos a crescente tendência de jogos web
 Estimular o raciocínio lógico e o conhecimento relacionados a cultura Pop, animes e jogos.
 
 ### 3. A descrição sucinta do produto de software que será produzido
-Um jogo interativo de web que consiste em descobrir que palavra será formada através de limitadas tentativas, você ganha quando formar a palavra certa, caso erre todas tentativas, você perde. Haverá 3 modos: termo (1 palavra), dueto (2 palavras simultâneas) e quarteto (4 palavras simultâneas)
+Um jogo interativo de web que consiste em descobrir que palavra será formada através de limitadas tentativas, você ganha quando formar a palavra certa, caso erre todas tentativas, você perde. Haverá 3 modos: termo (1 palavra), dueto (2 palavras simultâneas) e quarteto (4 palavras simultâneas).
 
 ### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 Tanto clientes quanto usuários são indivíduos que buscam um jogo de raciocínio lógico baseado em um assunto cultural específico que lhes interessem. 
