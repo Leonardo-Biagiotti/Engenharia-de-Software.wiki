@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h2 align="center">Lista de requisitos funcionais</h2>
+<h2 align="center">Lista de Requisitos Funcionais</h2>
 
 <table border="4", style="width:100%", align="center">
     <tr>
@@ -123,7 +123,7 @@
     </tr>
 </table>
 
-<h2 align="center">Lista de requisitos funcionais</h2>
+<h2 align="center">Lista de Requisitos Não Funcionais</h2>
 
 <table border="4", style="width:100%", align="center">
     <tr>
