@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
-
-<h2 align="center">Lista de requisitos</h2>
+<body>
+<h2 align="center">Lista de requisitos funcionais</h2>
 
 <table border="4", style="width:100%", align="center">
     <tr>
@@ -16,7 +16,7 @@
     <tr align="center">
         <td>1</td>
         <td>32150180</td>
-        <td>32150180@mackenzista.com.br</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
@@ -25,7 +25,7 @@
     <tr align="center">
         <td>2</td>
         <td>32160062</td>
-        <td>lb.beloti@gmail.com</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
@@ -34,7 +34,7 @@
     <tr align="center"> 
         <td>3</td>
         <td>32132611</td>
-        <td>32132611@mackenzista.com.br</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
@@ -43,7 +43,7 @@
     <tr align="center">
         <td>4</td>
         <td>32138628</td>
-        <td>32138628@mackenzista.com.br</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
@@ -52,7 +52,7 @@
     <tr align="center">
         <td>5</td>
         <td>32123213</td>
-        <td>32123213@mackenzista.com.br</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
@@ -61,88 +61,61 @@
     <tr align="center">
         <td>6</td>
         <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-    </tr>
-    <tr align="center">
-        <td>6</td>
-        <td>32150180</td>
-        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
     </tr>
     <tr align="center">
-        <td>6</td>
+        <td>7</td>
         <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-    </tr>
-    <tr align="center">
-        <td>6</td>
-        <td>32150180</td>
-        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
     </tr>
     <tr align="center">
-        <td>6</td>
+        <td>8</td>
         <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-    </tr>
-    <tr align="center">
-        <td>6</td>
-        <td>32150180</td>
-        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
     </tr>
     <tr align="center">
-        <td>6</td>
+        <td>9</td>
         <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-        <td>32150180</td>
-    </tr>
-    <tr align="center">
-        <td>6</td>
-        <td>32150180</td>
-        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
     </tr>
     <tr align="center">
-        <td>6</td>
+        <td>10</td>
         <td>32150180</td>
-        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
     </tr>
     <tr align="center">
-        <td>6</td>
+        <td>11</td>
+        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>12</td>
+        <td>32150180</td>
+        <td>RF</td>
         <td>32150180</td>
         <td>32150180</td>
         <td>32150180</td>
@@ -150,14 +123,89 @@
     </tr>
 </table>
 
-</li>
-</ul>
-</body>
-</html>
+<h2 align="center">Lista de requisitos funcionais</h2>
 
-</table>
-
-</li>
-</ul>
+<table border="4", style="width:100%", align="center">
+    <tr>
+        <th>Número do requisito</th>
+        <th>Descrição</th>
+        <th>Classificação</th>
+        <th>Dependências</th>
+        <th>Esforço</th>
+        <th>Relevância</th>
+        <th>Risco</th>
+    </tr>
+    <tr align="center">
+        <td>13</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>14</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>15</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>16</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>17</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>18</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>19</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
+    <tr align="center">
+        <td>20</td>
+        <td>32150180</td>
+        <td>RNF</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+        <td>32150180</td>
+    </tr>
 </body>
 </html>
