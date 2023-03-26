@@ -45,6 +45,9 @@
     <li><a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG1%5D-Definição-de-demanda-de-desenvolvimento#quadro-de-modelo-de-negócios">Quadro de Modelo de Negócios</a></li>
   </ul>
 </li>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG2%5D-Levantamento-de-requisitos">[TG2] Levantamento de requisitos
+</a>
+  </li>
 </ul>
 </body>
 </html>
