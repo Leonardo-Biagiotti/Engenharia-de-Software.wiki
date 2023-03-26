@@ -44,7 +44,7 @@
         <td>4</td>
         <td>O usuário pode escolher entre 3 modos de jogo: termo (1 palavra), dueto (2 palavra), quarteto (4 palavra).</td>
         <td>RF</td>
-        <td>4</td>
+        <td>9</td>
         <td>baixo</td>
         <td>alto</td>
         <td>alto</td>
