@@ -47,6 +47,15 @@
 </li>
   <li> <a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG2%5D-Levantamento-de-requisitos">[TG2] Levantamento de requisitos
   <li> <a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG3%5D-Modelagem-de-an%C3%A1lise">[TG3] Modelagem de análise
+   <ul>
+    <li><a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG3%5D-Modelagem-de-an%C3%A1lise#modelo-de-dom%C3%ADnio">Modelo de Domínio</a></li>
+  </ul>
+   <ul>
+    <li><a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG3%5D-Modelagem-de-an%C3%A1lise#especifica%C3%A7%C3%A3o-de-caso-de-uso---cen%C3%A1rio-jogar">Especificação de Caso de Uso</a></li>
+  </ul>
+   <ul>
+    <li><a href="https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/wiki/%5BTG3%5D-Modelagem-de-an%C3%A1lise#diagrama-de-sequ%C3%AAncia">Diagrama de Sequência</a></li>
+  </ul>
 </a>
   </li>
 </ul>
