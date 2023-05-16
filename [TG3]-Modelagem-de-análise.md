@@ -1,8 +1,8 @@
-<!DOCTYPE html>
-<html>
-<body>
-<h2 align="center">Especificação de Caso de Uso</h2>
+# Modelo de Domínio
+![image](https://github.com/Leonardo-Biagiotti/Engenharia-de-Software/assets/83614505/cebf029f-78dd-460a-959e-ebdc337593b1)
 
+
+# Especificação de Caso de Uso - Jogar
 # Cenário Jogar
 
 |Identificador|UC001|
@@ -40,3 +40,5 @@
 ||2. O sistema exibe uma mensagem informando ao jogador que essa palavra já foi tentada.|
 ||3. O sistema retorna ao passo 1 para que o jogador possa tentar novamente.|
 ||4. O sistema volta ao passo 4 do fluxo principal.|
+
+# Diagrama de Sequência
