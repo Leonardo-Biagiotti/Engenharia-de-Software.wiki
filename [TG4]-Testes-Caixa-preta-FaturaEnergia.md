@@ -2,12 +2,12 @@
 
 |Caso de teste|Entrada 01 (mês)|Entrada 02 (valor)|Saída Esperada
 | :---: | :---: | :---: | :---: | 
-|CT01|Abril - 4|350|420|
-|CT02|Junho - 6|150|162|
-|CT03|Julho - 7|400|640|
-|CT04|Setembro - 9|125|180|
-|CT05|Dezembro - 12|575|460|
-|CT06|Fevereiro - 2|200|144|
+|CT01|Abril|350|420|
+|CT02|Junho|150|162|
+|CT03|Julho|400|640|
+|CT04|Setembro|125|180|
+|CT05|Dezembro|575|460|
+|CT06|Fevereiro|200|144|
 
 Faixa de meses
 * Abril a Junho           multiplicadorTarifa = 1.5
