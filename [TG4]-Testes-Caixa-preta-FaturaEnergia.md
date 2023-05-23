@@ -19,7 +19,7 @@ Consumo energia
 * Consumo >=300              descontoConsumo = 0.0  
 
 Tarifa base
-* double valorTarifaBase = 0.80;
+* valorTarifaBase = 0.80;
 
 Cálculo Fatura
-* double mtOutValorFatura = (((valorTarifaBase * multiplicadorTarifa) * mtInValorMedicao) * (1 - descontoConsumo));
+* mtOutValorFatura = (((valorTarifaBase * multiplicadorTarifa) * mtInValorMedicao) * (1 - descontoConsumo));
